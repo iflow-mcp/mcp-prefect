@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 include = ["LICENSE"]
 
 [project]
-name = "mcp-prefect"
+name = "iflow-mcp_mcp-prefect"
 version = "3.6.1"
 description = "MCP Server for Prefect"
 readme = "README.md"
@@ -125,7 +125,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-prefect = "mcp_prefect.main:main"
+iflow-mcp_mcp-prefect = "mcp_prefect.main:main"
 
 [project.optional-dependencies]
 dev = [
